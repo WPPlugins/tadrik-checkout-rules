@@ -102,7 +102,12 @@ final class Tadrik_Checkout_Rules {
 			require_once TADRIK_CHECKOUT_RULES_DIR . 'includes/tadrik/class-tadrik-checkout-rules-more-tools.php';
 			require_once TADRIK_CHECKOUT_RULES_DIR . 'includes/class-tadrik-checkout-rules-menu.php';
 
+			require_once TADRIK_CHECKOUT_RULES_DIR . 'includes/class-tadrik-checkout-rules-review-ask.php';
+			require_once TADRIK_CHECKOUT_RULES_DIR . 'includes/class-tadrik-checkout-rules-survey.php';
+
 			( new Tadrik_Checkout_Rules_Menu() )->init();
+			( new Tadrik_Checkout_Rules_Review_Ask() )->init();
+			( new Tadrik_Checkout_Rules_Survey() )->init();
 
 			add_filter( 'plugin_action_links_' . plugin_basename( TADRIK_CHECKOUT_RULES_FILE ), array( $this, 'action_links' ) );
 		}

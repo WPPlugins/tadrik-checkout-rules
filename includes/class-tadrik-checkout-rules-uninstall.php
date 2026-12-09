@@ -23,6 +23,7 @@ final class Tadrik_Checkout_Rules_Uninstall {
 		'tadrik_checkout_rules_version',
 		'tadrik_checkout_rules_activity',
 		'tadrik_checkout_rules_failopen',
+		'tadrik_checkout_rules_review_ask',
 	);
 
 	/**

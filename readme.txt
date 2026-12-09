@@ -1,16 +1,18 @@
-=== Tadrik Checkout Rules – Hide Payment & Shipping Methods for WooCommerce ===
+=== Conditional Payment & Shipping Rules for WooCommerce ===
 Contributors: tadrik
-Tags: woocommerce, payment methods, shipping methods, checkout, minimum order
+Tags: payment methods, shipping methods, minimum order, cash on delivery, conditional payments
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Show each customer only the payment and shipping methods that fit: rules by cart total, country, role, product or category, plus a minimum order.
+Hide payment and shipping methods by cart total, country, role or product. Disable cash on delivery. Set a minimum or maximum order.
 
 == Description ==
+
+Tadrik Checkout Rules lets you hide payment methods and shipping methods in WooCommerce by cart total, country, postcode, customer role or product, and set a minimum or maximum order. Disable cash on delivery for large orders, or offer bank transfer only to trade customers.
 
 Some orders shouldn't be paid by cash on delivery. Some customers should only see bank transfer. When free shipping is on offer, the paid options shouldn't be. And a $12 order shouldn't get through at all. WooCommerce has nowhere to write these rules down.
 
@@ -44,6 +46,9 @@ We'd rather have people using it first. Paid plans for larger shops may come lat
 
 Made by Tadrik, the small-tools company behind Tadrik Inbox. Questions: hello@tadrik.com.
 
+**Also from Tadrik**
+[Tadrik Offers](https://tadrik.com/offers/): free gifts over a spend level, quantity deals and these checkout rules in one free plugin.
+
 == Installation ==
 
 1. Make sure WooCommerce is installed and active.
@@ -52,6 +57,18 @@ Made by Tadrik, the small-tools company behind Tadrik Inbox. Questions: hello@ta
 4. Check it on the Test a cart tab, then switch it on.
 
 == Frequently Asked Questions ==
+
+= How do I disable cash on delivery for some customers? =
+
+Add a rule that hides Cash on delivery when the cart total is at least an amount you choose, for some countries or postcodes, for a customer role, or for customers with no past orders.
+
+= How do I hide other shipping methods when free shipping is available? =
+
+Add a shipping rule that hides the paid shipping methods whenever free shipping is on offer. Local pickup can stay if you leave it out of the rule.
+
+= How do I show a payment method only to wholesale customers? =
+
+Hide it for everyone else: for example, a rule that hides Bank transfer when the customer is a guest or has the Customer role. Your wholesale role keeps it.
 
 = Does it work with the block checkout? =
 
@@ -114,9 +131,17 @@ Yes. Every feature is free while we launch, on any number of sites. Paid plans f
 
 == External services ==
 
-This plugin doesn't connect to any outside service, and it sends no data anywhere. Tadrik's privacy policy: https://tadrik.com/privacy.
+The plugin runs entirely on your store and sends no data anywhere while you use it. The one exception is optional: when you deactivate it, the Plugins screen asks why. Only if you click "Send & deactivate" does it send your chosen reason, your optional note (up to 500 characters) and the plugin, WordPress, WooCommerce and PHP versions to Tadrik's feedback service at ops.tadrik.com. It never sends your site address, your email address or any other personal data, and "Skip & deactivate" sends nothing. Privacy: https://tadrik.com/privacy.html.
+
+== Privacy ==
+
+The Plugins screen shows a short question when you deactivate this plugin: why are you deactivating? It is optional. Only if you click "Send & deactivate" does the plugin send your chosen reason, your optional note (up to 500 characters) and the plugin, WordPress, WooCommerce and PHP versions to Tadrik's feedback service at ops.tadrik.com. It never sends your site address, your email address or any other personal data, and "Skip & deactivate" sends nothing. Privacy: https://tadrik.com/privacy.html.
 
 == Changelog ==
+
+= 1.0.1 =
+* One dismissible request for a review on the Checkout Rules page, shown only after your rules have changed a real order.
+* An optional question when you deactivate the plugin. Nothing is sent unless you click "Send & deactivate".
 
 = 1.0.0 =
 * First version: payment and shipping method rules, stop-the-order messages, Test a cart, starter rules, and a list of recent orders your rules changed.
