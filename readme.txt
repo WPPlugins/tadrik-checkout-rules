@@ -1,22 +1,25 @@
-=== Conditional Payment & Shipping Rules for WooCommerce ===
+=== Tadrik Offers – Conditional Payment & Shipping Rules for WooCommerce ===
 Contributors: tadrik
 Tags: payment methods, shipping methods, minimum order, cash on delivery, conditional payments
 Requires at least: 6.5
-Tested up to: 7.1
+Tested up to: 7.2
+WC tested up to: 11.4
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Hide payment and shipping methods by cart total, country, role or product. Disable cash on delivery. Set a minimum or maximum order.
+Disable cash on delivery, hide shipping methods and set a minimum order by cart total, country, role or product.
 
 == Description ==
 
-Tadrik Checkout Rules lets you hide payment methods and shipping methods in WooCommerce by cart total, country, postcode, customer role or product, and set a minimum or maximum order. Disable cash on delivery for large orders, or offer bank transfer only to trade customers.
+**How do you hide a payment or shipping method in WooCommerce for some carts only?** Write a rule in one sentence: this free plugin applies it at checkout. It was called Tadrik Checkout Rules; it is now part of Tadrik Offers, and the slug and your rules stay the same.
+
+It lets you hide payment methods and shipping methods in WooCommerce by cart total, country, postcode, customer role or product, and set a minimum or maximum order. Disable cash on delivery for large orders, or offer bank transfer only to trade customers.
 
 Some orders shouldn't be paid by cash on delivery. Some customers should only see bank transfer. When free shipping is on offer, the paid options shouldn't be. And a $12 order shouldn't get through at all. WooCommerce has nowhere to write these rules down.
 
-Tadrik Checkout Rules gives you that place. Each rule reads as a sentence: "Hide Cash on delivery when the cart total is at least $300." Add it under WooCommerce > Checkout Rules, and every checkout follows it, the block checkout and the classic one.
+This plugin gives you that place. Each rule reads as a sentence: "Hide Cash on delivery when the cart total is at least $300." Add it under WooCommerce > Checkout Rules, and every checkout follows it, the block checkout and the classic one.
 
 **What it does**
 
@@ -33,26 +36,28 @@ Tadrik Checkout Rules gives you that place. Each rule reads as a sentence: "Hide
 * If anything goes wrong inside the plugin, your checkout works exactly as it would without it.
 * A customer can't pick a hidden method by editing the page: WooCommerce refuses it.
 
-**Everything is free while we launch**
+**Also free in this plugin**
 
-Every feature below is free, on as many sites as you like, with no account and no card:
+Every feature here is free, on as many sites as you like, with no account and no card:
 
 * Rename shipping methods for some customers, for example "Trade delivery, 2–3 days".
 * Quantity rules: sell in packs of 6, or set a minimum or maximum per product or category.
 * More conditions: postcode or ZIP (with wildcards and ranges), the customer's past orders (for example, no cash on delivery on a first order), email or email domain, and day and time.
 * Import and export your rules.
 
-We'd rather have people using it first. Paid plans for larger shops may come later; if they do, early users keep what they have. Details: https://tadrik.com/checkout-rules/
+If paid plans for this plugin ever come, early users keep what they have. Details: https://tadrik.com/offers/
 
-Made by Tadrik, the small-tools company behind Tadrik Inbox. Questions: hello@tadrik.com.
+Made by Tadrik. Questions: hello@tadrik.com.
 
 **Also from Tadrik**
-[Tadrik Offers](https://tadrik.com/offers/): free gifts over a spend level, quantity deals and these checkout rules in one free plugin.
+* [Tadrik Offers](https://tadrik.com/offers/): free gifts over a spend level, quantity deals and checkout rules in one plugin. Free, with paid Pro features.
+* [Tadrik Restock](https://tadrik.com/restock/): a waitlist for sold-out products. Free.
+* [Tadrik Wholesale](https://tadrik.com/wholesale/): trade prices for buyers you approve. Free.
 
 == Installation ==
 
 1. Make sure WooCommerce is installed and active.
-2. Under Plugins > Add New, search for "Tadrik Checkout Rules", then install and activate it. Or upload the zip under Plugins > Add New > Upload Plugin.
+2. Under Plugins > Add New, search for "Tadrik Offers Conditional Payment", then install and activate it. Or upload the zip under Plugins > Add New > Upload Plugin.
 3. Open WooCommerce > Checkout Rules. Start from one of the common rules, or write your own.
 4. Check it on the Test a cart tab, then switch it on.
 
@@ -131,13 +136,16 @@ Yes. Every feature is free while we launch, on any number of sites. Paid plans f
 
 == External services ==
 
-The plugin runs entirely on your store and sends no data anywhere while you use it. The one exception is optional: when you deactivate it, the Plugins screen asks why. Only if you click "Send & deactivate" does it send your chosen reason, your optional note (up to 500 characters) and the plugin, WordPress, WooCommerce and PHP versions to Tadrik's feedback service at ops.tadrik.com. It never sends your site address, your email address or any other personal data, and "Skip & deactivate" sends nothing. Privacy: https://tadrik.com/privacy.html.
+The plugin runs entirely on your store and sends no data anywhere while you use it. The one exception is optional: when you deactivate it, the Plugins screen asks why. Only if you click "Send & deactivate" does it send your chosen reason, your optional note (up to 500 characters) and the plugin, WordPress, WooCommerce and PHP versions to Tadrik's feedback service at ops.tadrik.com. It never sends your site address, your email address or any other personal data, and "Skip & deactivate" sends nothing. Privacy: https://tadrik.com/privacy.
 
 == Privacy ==
 
-The Plugins screen shows a short question when you deactivate this plugin: why are you deactivating? It is optional. Only if you click "Send & deactivate" does the plugin send your chosen reason, your optional note (up to 500 characters) and the plugin, WordPress, WooCommerce and PHP versions to Tadrik's feedback service at ops.tadrik.com. It never sends your site address, your email address or any other personal data, and "Skip & deactivate" sends nothing. Privacy: https://tadrik.com/privacy.html.
+The Plugins screen shows a short question when you deactivate this plugin: why are you deactivating? It is optional. Only if you click "Send & deactivate" does the plugin send your chosen reason, your optional note (up to 500 characters) and the plugin, WordPress, WooCommerce and PHP versions to Tadrik's feedback service at ops.tadrik.com. It never sends your site address, your email address or any other personal data, and "Skip & deactivate" sends nothing. Privacy: https://tadrik.com/privacy.
 
 == Changelog ==
+
+= 1.0.2 =
+* New plugin name and listing text. No changes to how the plugin works.
 
 = 1.0.1 =
 * One dismissible request for a review on the Checkout Rules page, shown only after your rules have changed a real order.

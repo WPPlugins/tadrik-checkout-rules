@@ -1,8 +1,8 @@
 <?php
 /**
- * Plugin Name:          Tadrik Checkout Rules – Hide Payment & Shipping Methods for WooCommerce
+ * Plugin Name:          Tadrik Offers – Conditional Payment & Shipping Rules for WooCommerce
  * Description:          Show each customer only the payment and shipping methods that fit: rules by cart total, country, role, product or category, plus a minimum order.
- * Version:              1.0.1
+ * Version:              1.0.2
  * Requires at least:    6.5
  * Requires PHP:         7.4
  * Requires Plugins:     woocommerce
@@ -25,7 +25,7 @@ if ( defined( 'TADRIK_CHECKOUT_RULES_VERSION' ) ) {
 	return;
 }
 
-define( 'TADRIK_CHECKOUT_RULES_VERSION', '1.0.1' );
+define( 'TADRIK_CHECKOUT_RULES_VERSION', '1.0.2' );
 // BUILD-FLAG: build.sh rewrites the next line to true for the launch zip (everything free). Keep it false here.
 define( 'TADRIK_CHECKOUT_RULES_LAUNCH', true );
 define( 'TADRIK_CHECKOUT_RULES_FILE', __FILE__ );
